@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lester Espinosa — Director de arte, diseñador gráfico e ilustrador</title>
+<meta name="description" content="Portafolio de Lester Espinosa García (@lestereg): dirección de arte, branding, ilustración, diseño editorial y campañas de comunicación social y cultural entre La Habana y Barcelona.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: dark;
+  --burdeos:#4d0f30;
+  --burdeos-2:#63163e;
+  --papel:#f7ecd9;
+  --papel-2:#efe0c6;
+  --tinta:#2b1410;
+  --terracota:#c85a32;
+  --petroleo:#14555a;
+  --ocre:#dda63f;
+  --rosa:#e86a92;
+  --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Archivo",system-ui,sans-serif;
+  background:
+    radial-gradient(1100px 600px at 85% -10%, rgba(232,106,146,.28), transparent 60%),
+    radial-gradient(900px 700px at -10% 30%, rgba(221,166,63,.16), transparent 55%),
+    linear-gradient(160deg,var(--burdeos-2),var(--burdeos) 55%,#3a0a24);
+  color:var(--papel);
+  min-height:100vh;
+  padding:clamp(14px,3vw,36px);
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+}
+.wrap{max-width:1180px;margin:0 auto;position:relative}
+a{color:inherit}
+.hand{font-family:"Caveat",cursive}
+
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{
+  background:var(--papel);color:var(--tinta);border-radius:var(--radius);
+  padding:clamp(20px,3vw,34px);
+  box-shadow:0 14px 34px rgba(0,0,0,.35), inset 0 0 0 1px rgba(43,20,16,.06);
+}
+.card.dark{background:#38102a;color:var(--papel)}
+.card.terra{background:var(--terracota);color:#fff7ea}
+.card.petro{background:var(--petroleo);color:#eaf4f0}
+
+.hero{grid-column:span 3;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.hero .kicker{font-family:"Caveat",cursive;font-size:clamp(22px,3vw,30px);color:var(--terracota);transform:rotate(-1.2deg)}
+.hero h1{font-size:clamp(38px,6.4vw,72px);font-weight:900;line-height:.98;letter-spacing:-.02em;text-transform:uppercase}
+.hero h1 .thin{display:block;font-weight:500;font-size:.42em;letter-spacing:.02em;text-transform:none;color:#6d4a3a;margin-top:10px;line-height:1.25}
+.hero p{font-size:clamp(15px,1.8vw,18px);line-height:1.55;max-width:62ch;color:#4a3226}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chip{font-size:13px;font-weight:700;padding:8px 14px;border-radius:999px;border:2px solid var(--tinta)}
+.chip.fill{background:var(--tinta);color:var(--papel)}
+.chip.terra{background:var(--terracota);border-color:var(--terracota);color:#fff7ea}
+.chip.petro{background:var(--petroleo);border-color:var(--petroleo);color:#eaf4f0}
+.chip.ocre{background:var(--ocre);border-color:var(--ocre);color:#3a2405}
+.avail{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-top:6px;color:var(--tinta)}
+.dot{width:12px;height:12px;border-radius:50%;background:#3d9b5f;box-shadow:0 0 0 4px rgba(61,155,95,.25);flex:none}
+
+.portrait{grid-column:span 1;padding:0;overflow:hidden;background:linear-gradient(170deg,#701c47,#4d0f30);display:flex;flex-direction:column}
+.portrait img{width:100%;flex:1;min-height:0;object-fit:contain;display:block}
+.portrait figcaption{padding:12px 16px 16px;font-family:"Caveat",cursive;font-size:22px;color:var(--papel);text-align:center;margin-top:auto}
+
+.links{grid-column:span 2}
+.links h2{font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-bottom:14px}
+.linklist{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.linklist a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  min-height:52px;padding:12px 16px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15px;
+  background:rgba(247,236,217,.1);border:1.5px solid rgba(247,236,217,.35);
+  transition:background .18s,transform .18s;
+}
+.linklist a:hover{background:rgba(247,236,217,.22);transform:translateY(-2px)}
+.linklist a small{display:block;font-weight:500;font-size:12px;opacity:.75}
+.linklist .arrow{font-size:18px;flex:none}
+.linklist a.wide{grid-column:span 2}
+
+.stats{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:center}
+.stat b{display:block;font-size:clamp(30px,4vw,44px);font-weight:900;line-height:1}
+.stat span{font-size:13.5px;font-weight:500;opacity:.92;line-height:1.35;display:block;margin-top:5px}
+
+.path{grid-column:span 4}
+.path h2{font-size:clamp(24px,3.4vw,34px);font-weight:900;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:6px}
+.path .sub{font-family:"Caveat",cursive;font-size:24px;color:var(--terracota);margin-bottom:20px}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tl{border-top:4px solid var(--tinta);padding-top:14px}
+.tl:nth-child(2){border-color:var(--terracota)}
+.tl:nth-child(3){border-color:var(--petroleo)}
+.tl .when{font-size:13px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#8a6a55}
+.tl h3{font-size:19px;font-weight:900;margin:6px 0 8px;line-height:1.25}
+.tl p{font-size:14.5px;line-height:1.55;color:#4a3226}
+
+.services{grid-column:span 4}
+.services h2{font-size:clamp(24px,3.4vw,34px);font-weight:900;text-transform:uppercase;margin:14px 4px 4px}
+.services .sub{font-family:"Caveat",cursive;font-size:24px;color:var(--ocre);margin:0 4px 18px}
+.svc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.svc{border-radius:var(--radius);padding:20px 18px;min-height:168px;display:flex;flex-direction:column;gap:8px;box-shadow:0 12px 28px rgba(0,0,0,.3)}
+.svc .num{font-family:"Caveat",cursive;font-size:24px;opacity:.85}
+.svc h3{font-size:18px;font-weight:900;line-height:1.2}
+.svc p{font-size:13.5px;line-height:1.5;opacity:.94}
+.svc:nth-child(1){background:var(--terracota);color:#fff7ea}
+.svc:nth-child(2){background:var(--ocre);color:#3a2405}
+.svc:nth-child(3){background:var(--petroleo);color:#eaf4f0}
+.svc:nth-child(4){background:var(--papel);color:var(--tinta)}
+.svc:nth-child(5){background:#38102a;color:var(--papel)}
+
+.gallery{grid-column:span 4}
+.gallery-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px;margin:14px 4px 18px}
+.gallery h2{font-size:clamp(24px,3.4vw,34px);font-weight:900;text-transform:uppercase}
+.gallery .sub{font-family:"Caveat",cursive;font-size:24px;color:var(--rosa)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{
+  font:inherit;font-weight:700;font-size:14px;min-height:42px;padding:9px 18px;border-radius:999px;cursor:pointer;
+  background:transparent;color:var(--papel);border:2px solid rgba(247,236,217,.55);transition:all .18s;
+}
+.filters button:hover{border-color:var(--papel)}
+.filters button[aria-pressed="true"]{background:var(--papel);color:var(--burdeos);border-color:var(--papel)}
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:start}
+.work{
+  background:var(--papel);border-radius:var(--radius);overflow:hidden;color:var(--tinta);
+  box-shadow:0 14px 34px rgba(0,0,0,.35);cursor:zoom-in;border:0;padding:0;text-align:left;font:inherit;width:100%;
+  transition:transform .2s;
+}
+.work:hover{transform:translateY(-4px)}
+.work img{width:100%;height:auto;display:block}
+.work figcaption{padding:12px 16px 15px}
+.work .t{font-weight:900;font-size:15.5px;line-height:1.3;display:block}
+.work .c{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a6a55;margin-top:3px;display:block}
+.work.hide{display:none}
+
+.bio-en{grid-column:span 2}
+.bio-en h2{font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-bottom:12px}
+.bio-en p{font-size:16.5px;line-height:1.6;font-weight:500}
+.bio-en .hand{font-size:24px;display:block;margin-top:14px}
+.host{grid-column:span 2}
+.host h2{font-size:20px;font-weight:900;margin-bottom:10px}
+.host p{font-size:14.5px;line-height:1.6;color:#4a3226}
+.host ol{margin:12px 0 0 20px;font-size:14.5px;line-height:1.65;color:#4a3226}
+.host code{background:var(--papel-2);padding:1px 7px;border-radius:6px;font-size:13px;font-weight:700}
+
+footer{grid-column:span 4;text-align:center;padding:26px 10px 8px;color:rgba(247,236,217,.85)}
+footer .hand{font-size:30px;color:var(--ocre);display:block;margin-bottom:8px}
+footer p{font-size:14px;line-height:1.9}
+footer a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--terracota);padding:4px 1px}
+
+.lb{position:fixed;inset:0;background:rgba(26,4,18,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:22px;z-index:50}
+.lb.open{display:flex}
+.lb img{max-width:min(94vw,860px);max-height:80vh;width:auto;height:auto;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.lb .cap{color:var(--papel);font-weight:700;text-align:center;font-size:16px}
+.lb .cap small{display:block;font-weight:500;opacity:.75;margin-top:3px}
+.lb button{
+  position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:2px solid rgba(247,236,217,.6);
+  background:transparent;color:var(--papel);font-size:22px;cursor:pointer;
+}
+.lb .nav{top:50%;transform:translateY(-50%)}
+.lb .prev{left:14px;right:auto}
+.lb .next{right:14px}
+
+@media (max-width:900px){
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .hero{grid-column:span 2}
+  .portrait{grid-column:span 1}
+  .links{grid-column:span 1}
+  .linklist{grid-template-columns:1fr}
+  .linklist a.wide{grid-column:span 1}
+  .stats{grid-column:span 2}
+  .path,.services,.gallery,footer{grid-column:span 2}
+  .timeline{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .svc:last-child{grid-column:span 2}
+  .works{grid-template-columns:repeat(2,1fr)}
+  .bio-en,.host{grid-column:span 2}
+}
+@media (max-width:520px){
+  .portrait{grid-column:span 2}
+  .links{grid-column:span 2}
+  .linklist{grid-template-columns:1fr 1fr}
+  .linklist a.wide{grid-column:span 2}
+  .works{grid-template-columns:1fr 1fr;gap:12px}
+  .svc-grid{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="bento">
+
+  <section class="card hero">
+    <p class="kicker">¡Hola! Soy Lester — @lestereg</p>
+    <h1>Lester Espinosa
+      <span class="thin">Director de arte · Diseñador gráfico e ilustrador</span>
+    </h1>
+    <p>Veinte años de trayectoria entre <strong>La Habana y Barcelona</strong> creando marcas, ilustraciones, publicaciones y campañas de comunicación social y cultural. Diseño con color, con oficio y con algo que decir: identidad, género, medio ambiente y comunidad son temas que vuelven una y otra vez en mi trabajo.</p>
+    <div class="chips">
+      <span class="chip fill">Branding</span>
+      <span class="chip terra">Ilustración</span>
+      <span class="chip ocre">Diseño editorial</span>
+      <span class="chip petro">Campañas sociales</span>
+      <span class="chip">Lettering a mano</span>
+      <span class="chip">Producción gráfica</span>
+    </div>
+    <p class="avail"><span class="dot" aria-hidden="true"></span> Disponible para proyectos freelance y contrato en Barcelona · Trabajo en castellano e inglés</p>
+  </section>
+
+  <figure class="card portrait">
+    <img src="assets/retrato.jpg" alt="Autorretrato de Lester Espinosa en recorte de papel en capas sobre fondo magenta burdeos: gafas cuadradas, barba canosa y camisa de cuadros verdes">
+    <figcaption>recorte de papel, mi estilo nº 1</figcaption>
+  </figure>
+
+  <nav class="card dark links" aria-label="Perfiles de Lester Espinosa">
+    <h2>Mis perfiles</h2>
+    <div class="linklist">
+      <a href="https://www.behance.net/lestereg" target="_blank" rel="noopener"><span>Behance<small>Portafolio y casos</small></span><span class="arrow">↗</span></a>
+      <a href="https://www.linkedin.com/in/lestereg/" target="_blank" rel="noopener"><span>LinkedIn<small>Trayectoria profesional</small></span><span class="arrow">↗</span></a>
+      <a href="https://www.instagram.com/lestereg/" target="_blank" rel="noopener"><span>Instagram<small>@lestereg</small></span><span class="arrow">↗</span></a>
+      <a href="https://www.domestika.org/es/lestereg" target="_blank" rel="noopener"><span>Domestika<small>Perfil creativo</small></span><span class="arrow">↗</span></a>
+      <a class="wide" href="https://drive.google.com/drive/folders/13XqTVkjOSi_6Fo8tdYgz3mZCOuVQB19L" target="_blank" rel="noopener"><span>Carpeta de trabajos en Drive<small>Rescatada de mi antiguo Bento</small></span><span class="arrow">↗</span></a>
+    </div>
+  </nav>
+
+  <section class="card terra stats" aria-label="Datos clave">
+    <div class="stat"><b>20 años</b><span>de oficio en diseño e ilustración</span></div>
+    <div class="stat"><b>2 ciudades</b><span>La Habana → Barcelona, una misma mirada</span></div>
+    <div class="stat"><b>ISDi</b><span>Instituto Superior de Diseño, La Habana · 2000–2005</span></div>
+    <div class="stat"><b>ES · EN</b><span>Comunicación en castellano e inglés</span></div>
+  </section>
+
+  <section class="card path">
+    <h2>Trayectoria</h2>
+    <p class="sub">de La Habana a Barcelona, sin soltar el lápiz</p>
+    <div class="timeline">
+      <article class="tl">
+        <p class="when">2022 — hoy</p>
+        <h3>ONG Centro Félix Varela</h3>
+        <p>Dirección de arte, diseño gráfico e ilustración para campañas como <strong>Masculinidades Liberadoras</strong>, <strong>Mujeres de Guano</strong> y el <strong>30 aniversario</strong> del centro: carteles, piezas para redes y materiales de sensibilización.</p>
+      </article>
+      <article class="tl">
+        <p class="when">2020 — 2022</p>
+        <h3>Redes Irma · Oxfam en Cuba</h3>
+        <p>Diseño e ilustración para un proyecto de resiliencia y medio ambiente con <strong>Oxfam</strong>, la <strong>Unión Europea</strong> y la <strong>Agencia Francesa de Desarrollo</strong>: identidad, editorial y comunicación para comunidades.</p>
+      </article>
+      <article class="tl">
+        <p class="when">2000 — 2005</p>
+        <h3>ISDi · La Habana</h3>
+        <p>Formación en el <strong>Instituto Superior de Diseño</strong>. Desde entonces, branding, diseño editorial, ilustración y producción gráfica para cultura, instituciones y organizaciones sociales.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="services">
+    <h2>Qué hago</h2>
+    <p class="sub">las cinco secciones de mi antiguo Bento, vivas otra vez</p>
+    <div class="svc-grid">
+      <article class="svc"><span class="num">uno</span><h3>Branding &amp; logotipos</h3><p>Identidades con carácter: marcas que se recuerdan y sistemas que aguantan el uso diario.</p></article>
+      <article class="svc"><span class="num">dos</span><h3>Posters y carteles</h3><p>Cartelismo de calle y de campaña: una idea clara, un golpe de color, cero relleno.</p></article>
+      <article class="svc"><span class="num">tres</span><h3>Social media</h3><p>Series gráficas para redes con plantilla propia: testimonio, cita y símbolo que se reconoce al instante.</p></article>
+      <article class="svc"><span class="num">cuatro</span><h3>Editorial</h3><p>Portadas, cuadernos formativos, trípticos e infografías que se leen de un vistazo.</p></article>
+      <article class="svc"><span class="num">cinco</span><h3>Web y producción</h3><p>Diseño web y producción de soportes de comunicación, del archivo a la imprenta.</p></article>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="gallery-head">
+      <div>
+        <h2>Trabajos</h2>
+        <p class="sub">cada gráfica completa, tal como salió de mi mano — toca para ampliar</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrar trabajos">
+        <button type="button" data-filter="all" aria-pressed="true">Todo</button>
+        <button type="button" data-filter="ilustracion" aria-pressed="false">Ilustración</button>
+        <button type="button" data-filter="campana" aria-pressed="false">Campañas</button>
+      </div>
+    </div>
+    <div class="works" id="works"></div>
+  </section>
+
+  <section class="card petro bio-en">
+    <h2>About me · from my old Bento</h2>
+    <p>“More than 18 years of experience as a graphic designer, with a wide career in the fields of branding, editorial design and illustration. Also have worked in web design and production of communication supports, arts, equality and gender violence; environment and resilience.”</p>
+    <span class="hand">— así me presentaba en Bento, y sigue siendo verdad (ya van 20)</span>
+  </section>
+
+  <section class="card host">
+    <h2>Esta página es un archivo tuyo</h2>
+    <p>Cuando Bento cerró, el perfil se perdió. Esta página no depende de ningún servicio de perfiles: es un archivo propio que puedes alojar gratis a largo plazo y mover cuando quieras.</p>
+    <ol>
+      <li>Sube esta carpeta a un repositorio de <strong>GitHub</strong> y activa <strong>GitHub Pages</strong>, o arrástrala a <strong>Cloudflare Pages</strong>: ambos son gratuitos y de empresas grandes.</li>
+      <li>Si un día quieres dirección propia, registra un dominio tipo <code>lestereg.com</code> y apúntalo ahí: la dirección será tuya, pase lo que pase con el alojamiento.</li>
+      <li>Guarda una copia de la carpeta en tu Drive, junto a tus trabajos.</li>
+    </ol>
+  </section>
+
+  <footer>
+    <span class="hand">caminando fui lo que fui</span>
+    <p>Lester Espinosa García · @lestereg · Barcelona<br>
+    <a href="https://www.behance.net/lestereg" target="_blank" rel="noopener">Behance</a> ·
+    <a href="https://www.linkedin.com/in/lestereg/" target="_blank" rel="noopener">LinkedIn</a> ·
+    <a href="https://www.instagram.com/lestereg/" target="_blank" rel="noopener">Instagram</a> ·
+    <a href="https://www.domestika.org/es/lestereg" target="_blank" rel="noopener">Domestika</a></p>
+  </footer>
+
+</div>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Trabajo ampliado">
+  <button type="button" id="lbClose" aria-label="Cerrar">✕</button>
+  <button type="button" class="nav prev" id="lbPrev" aria-label="Anterior">‹</button>
+  <button type="button" class="nav next" id="lbNext" aria-label="Siguiente">›</button>
+  <img id="lbImg" alt="">
+  <p class="cap"><span id="lbTitle"></span><small id="lbCat"></small></p>
+</div>
+
+<script>
+var WORKS = [
+  {src:"assets/azucar.jpg",    t:"«Traigo azúcar sin procesar pa’ resolver»", c:"Ilustración y lettering a mano", cat:"ilustracion", alt:"Ilustración de una mujer con caña de azúcar y lettering manuscrito que dice: traigo azúcar sin procesar pa’ resolver"},
+  {src:"assets/aprende.jpg",   t:"«Yo soy un hombre que aprende»", c:"Campaña · Masculinidades Liberadoras", cat:"campana", alt:"Pieza de campaña azul y naranja con una gota que salpica y el texto: Yo soy un hombre que aprende"},
+  {src:"assets/mambo.jpg",     t:"Arriba del mambo", c:"Ilustración", cat:"ilustracion", alt:"Ilustración Arriba del mambo, de Lester Espinosa"},
+  {src:"assets/equidad.jpg",   t:"Equidad", c:"Campaña social · cartel", cat:"campana", alt:"Cartel de campaña sobre equidad, de Lester Espinosa"},
+  {src:"assets/tizne.jpg",     t:"Tizne", c:"Ilustración", cat:"ilustracion", alt:"Ilustración Tizne, de Lester Espinosa"},
+  {src:"assets/alas.jpg",      t:"«No tiene culpa, tiene alas»", c:"Campaña social · cartel", cat:"campana", alt:"Cartel de campaña: no tiene culpa, tiene alas"},
+  {src:"assets/gao.jpg",       t:"Gao", c:"Ilustración", cat:"ilustracion", alt:"Ilustración Gao, de Lester Espinosa"},
+  {src:"assets/liderazgo.jpg", t:"Liderazgo", c:"Campaña social · cartel", cat:"campana", alt:"Cartel de campaña sobre liderazgo, de Lester Espinosa"},
+  {src:"assets/piloto.jpg",    t:"Piloto", c:"Ilustración", cat:"ilustracion", alt:"Ilustración Piloto, de Lester Espinosa"},
+  {src:"assets/unete.jpg",     t:"Únete", c:"Campaña social · cartel", cat:"campana", alt:"Cartel de campaña Únete, de Lester Espinosa"},
+  {src:"assets/elpidio.jpg",   t:"Elpidio", c:"Ilustración", cat:"ilustracion", alt:"Ilustración Elpidio, de Lester Espinosa"},
+  {src:"assets/acompanala.jpg",t:"Acompáñala", c:"Campaña social · cartel", cat:"campana", alt:"Cartel de campaña Acompáñala, de Lester Espinosa"}
+];
+
+var worksEl = document.getElementById("works");
+var visible = WORKS.slice();
+var current = 0;
+
+WORKS.forEach(function(w, i){
+  var b = document.createElement("button");
+  b.type = "button";
+  b.className = "work";
+  b.dataset.cat = w.cat;
+  b.setAttribute("aria-label", "Ampliar: " + w.t);
+  var fig = document.createElement("figure");
+  var img = document.createElement("img");
+  img.src = w.src; img.alt = w.alt; img.loading = "lazy";
+  var cap = document.createElement("figcaption");
+  var t = document.createElement("span"); t.className = "t"; t.textContent = w.t;
+  var c = document.createElement("span"); c.className = "c"; c.textContent = w.c;
+  cap.appendChild(t); cap.appendChild(c);
+  fig.appendChild(img); fig.appendChild(cap);
+  b.appendChild(fig);
+  b.addEventListener("click", function(){ openLb(i); });
+  worksEl.appendChild(b);
+});
+
+var filterBtns = document.querySelectorAll(".filters button");
+filterBtns.forEach(function(btn){
+  btn.addEventListener("click", function(){
+    filterBtns.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+    btn.setAttribute("aria-pressed","true");
+    var f = btn.dataset.filter;
+    visible = WORKS.filter(function(w){ return f === "all" || w.cat === f; });
+    document.querySelectorAll(".work").forEach(function(el){
+      el.classList.toggle("hide", f !== "all" && el.dataset.cat !== f);
+    });
+  });
+});
+
+var lb = document.getElementById("lb"),
+    lbImg = document.getElementById("lbImg"),
+    lbTitle = document.getElementById("lbTitle"),
+    lbCat = document.getElementById("lbCat");
+
+function showLb(){
+  var w = visible[current];
+  lbImg.src = w.src; lbImg.alt = w.alt;
+  lbTitle.textContent = w.t; lbCat.textContent = w.c;
+}
+function openLb(globalIdx){
+  var pos = visible.indexOf(WORKS[globalIdx]);
+  current = pos >= 0 ? pos : 0;
+  showLb();
+  lb.classList.add("open");
+  document.getElementById("lbClose").focus();
+}
+function closeLb(){ lb.classList.remove("open"); lbImg.removeAttribute("src"); }
+function step(d){ current = (current + d + visible.length) % visible.length; showLb(); }
+
+document.getElementById("lbClose").addEventListener("click", closeLb);
+document.getElementById("lbPrev").addEventListener("click", function(){ step(-1); });
+document.getElementById("lbNext").addEventListener("click", function(){ step(1); });
+lb.addEventListener("click", function(e){ if(e.target === lb) closeLb(); });
+document.addEventListener("keydown", function(e){
+  if(!lb.classList.contains("open")) return;
+  if(e.key === "Escape") closeLb();
+  if(e.key === "ArrowLeft") step(-1);
+  if(e.key === "ArrowRight") step(1);
+});
+</script>
+</body>
+</html>
