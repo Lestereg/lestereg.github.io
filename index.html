@@ -3,362 +3,726 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lester Espinosa — Director de arte, diseñador gráfico e ilustrador</title>
-<meta name="description" content="Portafolio de Lester Espinosa García (@lestereg): dirección de arte, branding, ilustración, diseño editorial y campañas de comunicación social y cultural entre La Habana y Barcelona.">
+<title>Lester Espinosa García (Leg) — Director de arte, diseñador gráfico e ilustrador</title>
+<meta name="description" content="Portafolio de Lester Espinosa García (@lestereg): dirección de arte, branding, ilustración, diseño editorial y campañas de comunicación social y cultural entre La Habana y Barcelona. Veinte años de trayectoria.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Marcellus&display=swap" rel="stylesheet">
 <style>
 :root{
-  color-scheme: dark;
-  --burdeos:#4d0f30;
-  --burdeos-2:#63163e;
-  --papel:#f7ecd9;
-  --papel-2:#efe0c6;
-  --tinta:#2b1410;
-  --terracota:#c85a32;
-  --petroleo:#14555a;
-  --ocre:#dda63f;
-  --rosa:#e86a92;
-  --radius:22px;
+  color-scheme:light;
+  --paper:#fff;
+  --ink:#121212;
+  --ink-2:#333;
+  --grey:#666;
+  --rule:#121212;
+  --hair:#d9d9d9;
+  --orange:#c75109;
+  --orange-light:#f4b183;
+  --serif:"Libre Caslon Text",serif;
+  --display:"Marcellus",serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
-  font-family:"Archivo",system-ui,sans-serif;
-  background:
-    radial-gradient(1100px 600px at 85% -10%, rgba(232,106,146,.28), transparent 60%),
-    radial-gradient(900px 700px at -10% 30%, rgba(221,166,63,.16), transparent 55%),
-    linear-gradient(160deg,var(--burdeos-2),var(--burdeos) 55%,#3a0a24);
-  color:var(--papel);
-  min-height:100vh;
-  padding:clamp(14px,3vw,36px);
+  font-family:var(--serif);
+  background:var(--paper);
+  color:var(--ink);
+  font-size:17px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
 }
-body::before{
-  content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
-}
-.wrap{max-width:1180px;margin:0 auto;position:relative}
+::selection{background:var(--ink);color:#fff}
 a{color:inherit}
-.hand{font-family:"Caveat",cursive}
+img{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
 
-.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.card{
-  background:var(--papel);color:var(--tinta);border-radius:var(--radius);
-  padding:clamp(20px,3vw,34px);
-  box-shadow:0 14px 34px rgba(0,0,0,.35), inset 0 0 0 1px rgba(43,20,16,.06);
+/* ---------- rúbricas y filetes ---------- */
+.rubric{
+  font-family:var(--display);
+  font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--orange);text-align:center;
 }
-.card.dark{background:#38102a;color:var(--papel)}
-.card.terra{background:var(--terracota);color:#fff7ea}
-.card.petro{background:var(--petroleo);color:#eaf4f0}
+.rule-double{border-top:3px solid var(--rule);position:relative}
+.rule-double::after{content:"";display:block;border-top:1px solid var(--rule);margin-top:3px}
+.ornament{text-align:center;font-size:15px;letter-spacing:.6em;color:var(--ink);padding:6px 0 0 .6em}
 
-.hero{grid-column:span 3;display:flex;flex-direction:column;justify-content:center;gap:14px}
-.hero .kicker{font-family:"Caveat",cursive;font-size:clamp(22px,3vw,30px);color:var(--terracota);transform:rotate(-1.2deg)}
-.hero h1{font-size:clamp(38px,6.4vw,72px);font-weight:900;line-height:.98;letter-spacing:-.02em;text-transform:uppercase}
-.hero h1 .thin{display:block;font-weight:500;font-size:.42em;letter-spacing:.02em;text-transform:none;color:#6d4a3a;margin-top:10px;line-height:1.25}
-.hero p{font-size:clamp(15px,1.8vw,18px);line-height:1.55;max-width:62ch;color:#4a3226}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.chip{font-size:13px;font-weight:700;padding:8px 14px;border-radius:999px;border:2px solid var(--tinta)}
-.chip.fill{background:var(--tinta);color:var(--papel)}
-.chip.terra{background:var(--terracota);border-color:var(--terracota);color:#fff7ea}
-.chip.petro{background:var(--petroleo);border-color:var(--petroleo);color:#eaf4f0}
-.chip.ocre{background:var(--ocre);border-color:var(--ocre);color:#3a2405}
-.avail{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-top:6px;color:var(--tinta)}
-.dot{width:12px;height:12px;border-radius:50%;background:#3d9b5f;box-shadow:0 0 0 4px rgba(61,155,95,.25);flex:none}
-
-.portrait{grid-column:span 1;padding:0;overflow:hidden;background:linear-gradient(170deg,#701c47,#4d0f30);display:flex;flex-direction:column}
-.portrait img{width:100%;flex:1;min-height:0;object-fit:contain;display:block}
-.portrait figcaption{padding:12px 16px 16px;font-family:"Caveat",cursive;font-size:22px;color:var(--papel);text-align:center;margin-top:auto}
-
-.links{grid-column:span 2}
-.links h2{font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-bottom:14px}
-.linklist{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.linklist a{
-  display:flex;align-items:center;justify-content:space-between;gap:8px;
-  min-height:52px;padding:12px 16px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15px;
-  background:rgba(247,236,217,.1);border:1.5px solid rgba(247,236,217,.35);
-  transition:background .18s,transform .18s;
+/* ---------- cabecera ---------- */
+.masthead{text-align:center;padding:clamp(36px,6.5vw,68px) 0 clamp(28px,4.5vw,46px)}
+.masthead .role{
+  font-family:var(--display);font-size:clamp(11.5px,1.6vw,13.5px);
+  letter-spacing:.24em;text-transform:uppercase;color:var(--orange);
+  margin-bottom:clamp(14px,2.4vw,22px);
 }
-.linklist a:hover{background:rgba(247,236,217,.22);transform:translateY(-2px)}
-.linklist a small{display:block;font-weight:500;font-size:12px;opacity:.75}
-.linklist .arrow{font-size:18px;flex:none}
-.linklist a.wide{grid-column:span 2}
+.masthead h1{
+  font-family:var(--display);font-weight:400;
+  font-size:clamp(30px,4.85vw,64px);line-height:1.08;letter-spacing:.01em;
+  text-transform:uppercase;margin:0;text-wrap:balance;
+}
+@media (min-width:680px){
+  .masthead h1{white-space:nowrap;text-wrap:nowrap}
+}
+@media (max-width:679px){
+  .masthead h1{font-size:clamp(30px,8.6vw,40px)}
+}
+/* (Leg): línea inferior, mayor puntaje, cursiva y naranja */
+.masthead h1 .leg{
+  display:block;text-transform:none;white-space:nowrap;
+  font-family:var(--serif);font-style:italic;
+  font-size:1.38em;line-height:1.05;letter-spacing:0;
+  color:var(--orange);margin-top:.1em;
+}
+.masthead .standfirst{
+  font-family:var(--serif);font-style:italic;
+  font-size:clamp(18px,2.6vw,23px);line-height:1.5;color:var(--ink-2);
+  text-align:center;max-width:58ch;margin:clamp(18px,3vw,26px) auto 0;
+}
 
-.stats{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:center}
-.stat b{display:block;font-size:clamp(30px,4vw,44px);font-weight:900;line-height:1}
-.stat span{font-size:13.5px;font-weight:500;opacity:.92;line-height:1.35;display:block;margin-top:5px}
+/* ---------- barra de navegación negra ---------- */
+.navbar{
+  position:sticky;top:0;z-index:40;background:var(--ink);color:#fff;
+}
+.navbar .wrap{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+.navbar a{
+  font-family:var(--display);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;
+  text-decoration:none;padding:15px 16px 13px;min-height:46px;display:inline-flex;align-items:center;
+}
+.navbar a:hover{color:var(--orange-light)}
+.navbar a.sep{pointer-events:none;color:#777;padding-left:0;padding-right:0}
 
-.path{grid-column:span 4}
-.path h2{font-size:clamp(24px,3.4vw,34px);font-weight:900;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:6px}
-.path .sub{font-family:"Caveat",cursive;font-size:24px;color:var(--terracota);margin-bottom:20px}
-.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.tl{border-top:4px solid var(--tinta);padding-top:14px}
-.tl:nth-child(2){border-color:var(--terracota)}
-.tl:nth-child(3){border-color:var(--petroleo)}
-.tl .when{font-size:13px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#8a6a55}
-.tl h3{font-size:19px;font-weight:900;margin:6px 0 8px;line-height:1.25}
-.tl p{font-size:14.5px;line-height:1.55;color:#4a3226}
+/* ---------- historia principal ---------- */
+.lead{padding:clamp(36px,6vw,64px) 0 clamp(28px,4vw,44px);text-align:center}
+.lead h2{
+  font-family:var(--display);font-weight:400;text-transform:uppercase;
+  font-size:clamp(20px,5.4vw,64px);line-height:1.12;letter-spacing:.01em;
+  margin:16px auto 18px;
+}
+.lead .dek{
+  font-size:clamp(18px,2.6vw,23px);line-height:1.55;color:var(--ink-2);
+  max-width:58ch;margin:0 auto;
+}
+.lead-grid{
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);
+  gap:clamp(28px,5vw,64px);text-align:left;align-items:start;
+  margin-top:clamp(30px,5vw,52px);
+}
+figure.art img{display:block;width:100%;height:auto}
+/* foto de perfil: completa, sin recorte ni marco, sobre panel gris tenue */
+figure.lead-photo{
+  background:#f1f1f1;
+  padding:clamp(18px,2.6vw,28px);
+}
+figure.lead-photo img{
+  width:min(100%,400px);margin:0 auto;
+  border:0;padding:0;background:transparent;
+}
+figure.lead-photo figcaption{max-width:400px;margin-left:auto;margin-right:auto;border-top-color:#d4d4d4}
+figcaption{
+  font-style:italic;font-size:14.5px;line-height:1.55;color:var(--ink-2);
+  padding-top:12px;border-top:1px solid var(--hair);margin-top:12px;
+}
+figcaption .credit{
+  display:block;font-style:normal;font-family:var(--display);
+  font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-top:6px;
+}
+/* historia principal: una sola columna, itálica, un punto mayor,
+   justificación a la izquierda, en el mismo naranja que «(Leg)» */
+.body-cols{
+  max-width:62ch;margin-inline:auto;
+  font-style:italic;font-size:calc(1em + 1pt);line-height:1.7;
+  color:var(--orange);
+}
+.body-cols p{
+  margin-bottom:1.1em;text-align:left;text-align-last:auto;
+  hyphens:auto;
+}
+.body-cols p:first-child::first-letter{
+  font-family:var(--serif);font-style:italic;font-size:68px;line-height:.85;
+  float:left;padding:6px 12px 0 0;color:var(--orange);
+}
+.pull{
+  font-family:var(--display);font-style:normal;font-size:clamp(22px,3vw,29px);line-height:1.35;color:var(--ink);
+  text-align:center;text-transform:uppercase;letter-spacing:.02em;
+  padding:26px 10px;margin:8px 0 20px;
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  break-inside:avoid;column-span:all;hyphens:none;
+}
+.pull small{display:block;font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;font-size:15px;color:var(--grey);margin-top:10px}
+.facts{border-top:3px solid var(--rule);padding-top:16px;margin-top:6px}
+.facts h3{font-family:var(--display);font-weight:400;font-size:13px;letter-spacing:.24em;text-transform:uppercase;margin-bottom:12px}
+.facts dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:15.5px}
+.facts dt{font-family:var(--display);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--grey);padding-top:4px}
+.facts dd{line-height:1.5}
 
-.services{grid-column:span 4}
-.services h2{font-size:clamp(24px,3.4vw,34px);font-weight:900;text-transform:uppercase;margin:14px 4px 4px}
-.services .sub{font-family:"Caveat",cursive;font-size:24px;color:var(--ocre);margin:0 4px 18px}
-.svc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-.svc{border-radius:var(--radius);padding:20px 18px;min-height:168px;display:flex;flex-direction:column;gap:8px;box-shadow:0 12px 28px rgba(0,0,0,.3)}
-.svc .num{font-family:"Caveat",cursive;font-size:24px;opacity:.85}
-.svc h3{font-size:18px;font-weight:900;line-height:1.2}
-.svc p{font-size:13.5px;line-height:1.5;opacity:.94}
-.svc:nth-child(1){background:var(--terracota);color:#fff7ea}
-.svc:nth-child(2){background:var(--ocre);color:#3a2405}
-.svc:nth-child(3){background:var(--petroleo);color:#eaf4f0}
-.svc:nth-child(4){background:var(--papel);color:var(--tinta)}
-.svc:nth-child(5){background:#38102a;color:var(--papel)}
+/* ---------- secciones / departamentos ---------- */
+section.dept{padding:clamp(44px,7vw,76px) 0 10px}
+.dept-head{text-align:center;margin-bottom:clamp(28px,4.5vw,46px)}
+.dept-head h2{
+  font-family:var(--display);font-weight:400;text-transform:uppercase;
+  font-size:clamp(30px,5vw,52px);line-height:1.12;margin:14px auto 14px;max-width:22ch;
+}
+.dept-head .dek{font-style:italic;font-size:clamp(16.5px,2.3vw,20px);color:var(--ink-2);max-width:62ch;margin:0 auto;line-height:1.6}
 
-.gallery{grid-column:span 4}
-.gallery-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px;margin:14px 4px 18px}
-.gallery h2{font-size:clamp(24px,3.4vw,34px);font-weight:900;text-transform:uppercase}
-.gallery .sub{font-family:"Caveat",cursive;font-size:24px;color:var(--rosa)}
-.filters{display:flex;gap:8px;flex-wrap:wrap}
+/* filtros */
+.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:36px}
 .filters button{
-  font:inherit;font-weight:700;font-size:14px;min-height:42px;padding:9px 18px;border-radius:999px;cursor:pointer;
-  background:transparent;color:var(--papel);border:2px solid rgba(247,236,217,.55);transition:all .18s;
+  font-family:var(--display);font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  min-height:44px;padding:11px 22px;border:1px solid var(--ink);border-radius:999px;
+  background:#fff;color:var(--ink);cursor:pointer;transition:background .18s,color .18s;
 }
-.filters button:hover{border-color:var(--papel)}
-.filters button[aria-pressed="true"]{background:var(--papel);color:var(--burdeos);border-color:var(--papel)}
-.works{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:start}
-.work{
-  background:var(--papel);border-radius:var(--radius);overflow:hidden;color:var(--tinta);
-  box-shadow:0 14px 34px rgba(0,0,0,.35);cursor:zoom-in;border:0;padding:0;text-align:left;font:inherit;width:100%;
-  transition:transform .2s;
+.filters button:hover{background:#f2f2f2}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+/* galería: gráficas completas, sin recorte */
+.works{columns:3;column-gap:40px}
+.work{break-inside:avoid;margin-bottom:44px}
+.work button{
+  display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;font:inherit;text-align:left;
 }
-.work:hover{transform:translateY(-4px)}
-.work img{width:100%;height:auto;display:block}
-.work figcaption{padding:12px 16px 15px}
-.work .t{font-weight:900;font-size:15.5px;line-height:1.3;display:block}
-.work .c{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a6a55;margin-top:3px;display:block}
+.work img{display:block;width:100%;height:auto;transition:opacity .2s}
+.work button:hover img{opacity:.88}
+.work .rubric{text-align:left;margin-bottom:8px}
+.work h3{font-family:var(--display);font-weight:400;font-size:21px;line-height:1.3;margin-bottom:12px}
+.work figcaption{margin-top:12px}
 .work.hide{display:none}
-
-.bio-en{grid-column:span 2}
-.bio-en h2{font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-bottom:12px}
-.bio-en p{font-size:16.5px;line-height:1.6;font-weight:500}
-.bio-en .hand{font-size:24px;display:block;margin-top:14px}
-.host{grid-column:span 2}
-.host h2{font-size:20px;font-weight:900;margin-bottom:10px}
-.host p{font-size:14.5px;line-height:1.6;color:#4a3226}
-.host ol{margin:12px 0 0 20px;font-size:14.5px;line-height:1.65;color:#4a3226}
-.host code{background:var(--papel-2);padding:1px 7px;border-radius:6px;font-size:13px;font-weight:700}
-
-footer{grid-column:span 4;text-align:center;padding:26px 10px 8px;color:rgba(247,236,217,.85)}
-footer .hand{font-size:30px;color:var(--ocre);display:block;margin-bottom:8px}
-footer p{font-size:14px;line-height:1.9}
-footer a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--terracota);padding:4px 1px}
-
-.lb{position:fixed;inset:0;background:rgba(26,4,18,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:22px;z-index:50}
-.lb.open{display:flex}
-.lb img{max-width:min(94vw,860px);max-height:80vh;width:auto;height:auto;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.6)}
-.lb .cap{color:var(--papel);font-weight:700;text-align:center;font-size:16px}
-.lb .cap small{display:block;font-weight:500;opacity:.75;margin-top:3px}
-.lb button{
-  position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:2px solid rgba(247,236,217,.6);
-  background:transparent;color:var(--papel);font-size:22px;cursor:pointer;
+.behance-note{
+  text-align:center;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+  padding:30px 18px;margin-top:6px;
 }
+.behance-note .big{font-family:var(--display);text-transform:uppercase;font-size:clamp(22px,3.4vw,32px);line-height:1.3}
+.behance-note p{font-style:italic;color:var(--ink-2);max-width:66ch;margin:12px auto 18px}
+.btn{
+  display:inline-flex;align-items:center;min-height:48px;padding:12px 28px;
+  background:var(--ink);color:#fff;text-decoration:none;
+  font-family:var(--display);font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;
+}
+.btn:hover{background:var(--orange)}
+
+/* casos */
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.case{border-top:1px solid var(--rule);padding:26px 0 30px}
+.case .no{font-family:var(--display);color:var(--orange);font-size:13px;letter-spacing:.2em}
+.case h3{font-family:var(--display);font-weight:400;font-size:clamp(22px,2.8vw,28px);line-height:1.25;margin:8px 0 4px}
+.case .meta{font-style:italic;color:var(--grey);font-size:15px;margin-bottom:10px}
+.case p{color:var(--ink-2);font-size:16px}
+
+/* trayectoria */
+.timeline{border-top:3px solid var(--rule)}
+.job{
+  display:grid;grid-template-columns:190px minmax(0,1fr);gap:12px 44px;
+  padding:26px 0;border-bottom:1px solid var(--hair);
+}
+.job .when{font-family:var(--display);font-size:13px;letter-spacing:.14em;text-transform:uppercase;line-height:1.7;padding-top:5px}
+.job .when span{display:block;color:var(--grey);letter-spacing:.1em}
+.job h3{font-family:var(--display);font-weight:400;font-size:23px;line-height:1.3}
+.job h3 .org{color:var(--orange)}
+.job p{color:var(--ink-2);font-size:16px;margin-top:6px;max-width:72ch}
+
+/* servicios */
+.services{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0 36px;counter-reset:svc;border-top:3px solid var(--rule)}
+.services li{counter-increment:svc;border-bottom:1px solid var(--hair);padding:22px 0}
+.services li::before{
+  content:counter(svc,decimal-leading-zero);
+  display:block;font-family:var(--display);color:var(--orange);font-size:13px;letter-spacing:.2em;margin-bottom:8px;
+}
+.services .t{font-family:var(--display);text-transform:uppercase;letter-spacing:.04em;font-size:17px;line-height:1.4;display:block}
+.services .d{font-style:italic;color:var(--grey);font-size:14.5px;display:block;margin-top:5px;line-height:1.55}
+
+/* aptitudes */
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:0 44px;border-top:3px solid var(--rule)}
+.skill-col{padding:24px 0 8px}
+.skill-col h3{font-family:var(--display);font-weight:400;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
+.skill-col ul{list-style:none}
+.skill-col li{padding:7px 0;border-bottom:1px solid var(--hair);font-size:15.5px;line-height:1.45}
+.skill-col li:last-child{border-bottom:0}
+
+/* tres columnas finales */
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px;border-top:3px solid var(--rule)}
+.trio>div{padding:26px 0 8px}
+.trio h3{font-family:var(--display);font-weight:400;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);margin-bottom:14px}
+.trio p{color:var(--ink-2);font-size:16px;margin-bottom:10px}
+.trio .big{font-family:var(--display);font-size:24px;line-height:1.35;color:var(--ink);text-transform:uppercase}
+
+/* contacto / pie negro */
+footer{background:var(--ink);color:#fff;margin-top:clamp(56px,8vw,90px);padding:clamp(48px,7vw,76px) 0 40px;text-align:center}
+footer .rubric{color:var(--orange-light)}
+footer h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(30px,5.4vw,56px);line-height:1.15;margin:16px auto 16px;max-width:20ch}
+footer .dek{font-style:italic;color:#d8d8d8;max-width:60ch;margin:0 auto 34px;font-size:18px;line-height:1.6}
+.profiles{display:flex;justify-content:center;flex-wrap:wrap;gap:0;border-top:1px solid #444;border-bottom:1px solid #444;max-width:980px;margin:0 auto}
+.profiles a{
+  flex:1 1 160px;text-decoration:none;padding:22px 14px;min-height:56px;
+  border-right:1px solid #444;
+}
+.profiles a:last-child{border-right:0}
+.profiles a:hover{background:#1e1e1e}
+.profiles .n{font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-size:16px;display:block}
+.profiles .d{font-style:italic;color:#aaa;font-size:13.5px;display:block;margin-top:4px}
+footer .sign{width:120px;margin:38px auto 0;border-top:1px solid #666}
+footer .colophon{
+  font-family:var(--display);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#999;
+  margin-top:22px;line-height:2;
+}
+
+/* visor */
+.lb{position:fixed;inset:0;background:rgba(255,255,255,.97);display:none;align-items:center;justify-content:center;flex-direction:column;gap:16px;padding:64px 20px 28px;z-index:60}
+.lb.open{display:flex}
+.lb img{max-width:min(94vw,840px);max-height:76vh;width:auto;height:auto}
+.lb .cap{font-style:italic;text-align:center;font-size:16px;color:var(--ink-2);max-width:64ch}
+.lb .cap b{font-family:var(--display);font-style:normal;font-weight:400;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);display:block;font-size:19px;margin-bottom:4px}
+.lb button{
+  position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;
+  border:1px solid var(--ink);background:#fff;color:var(--ink);font-size:19px;cursor:pointer;
+  font-family:var(--serif);
+}
+.lb button:hover{background:var(--ink);color:#fff}
 .lb .nav{top:50%;transform:translateY(-50%)}
 .lb .prev{left:14px;right:auto}
 .lb .next{right:14px}
 
-@media (max-width:900px){
-  .bento{grid-template-columns:repeat(2,1fr)}
-  .hero{grid-column:span 2}
-  .portrait{grid-column:span 1}
-  .links{grid-column:span 1}
-  .linklist{grid-template-columns:1fr}
-  .linklist a.wide{grid-column:span 1}
-  .stats{grid-column:span 2}
-  .path,.services,.gallery,footer{grid-column:span 2}
-  .timeline{grid-template-columns:1fr}
-  .svc-grid{grid-template-columns:repeat(2,1fr)}
-  .svc:last-child{grid-column:span 2}
-  .works{grid-template-columns:repeat(2,1fr)}
-  .bio-en,.host{grid-column:span 2}
+@media (max-width:1020px){
+  .works{columns:2}
+  .services{grid-template-columns:repeat(3,1fr)}
+  .skills{grid-template-columns:repeat(2,1fr)}
 }
-@media (max-width:520px){
-  .portrait{grid-column:span 2}
-  .links{grid-column:span 2}
-  .linklist{grid-template-columns:1fr 1fr}
-  .linklist a.wide{grid-column:span 2}
-  .works{grid-template-columns:1fr 1fr;gap:12px}
-  .svc-grid{grid-template-columns:1fr 1fr}
+@media (max-width:820px){
+  .lead-grid{grid-template-columns:1fr}
+  .body-cols{columns:1}
+  .cases{grid-template-columns:1fr}
+  .trio{grid-template-columns:1fr}
+  .job{grid-template-columns:1fr;gap:4px}
+  .job .when span{display:inline;margin-left:10px}
+}
+@media (max-width:560px){
+  body{font-size:16.5px}
+  .navbar a{padding:13px 9px 11px;font-size:11.5px;letter-spacing:.14em}
+  .works{columns:2;column-gap:20px}
+  .work{margin-bottom:32px}
+  .work h3{font-size:17px}
+  figcaption{font-size:13.5px}
+  .services{grid-template-columns:repeat(2,1fr)}
+  .skills{grid-template-columns:1fr}
+  .profiles a{flex:1 1 46%;border-bottom:1px solid #444}
+  .lb .nav{top:auto;bottom:18px;transform:none}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;scroll-behavior:auto!important}
 }
+@media print{
+  .navbar,.filters,.lb{display:none!important}
+  section.dept{padding-top:28px}
+  footer{background:#fff;color:#000;border-top:3px solid #000}
+  footer .dek,footer .colophon{color:#333}
+}
 </style>
 </head>
 <body>
+
+<header class="wrap">
+  <div class="masthead">
+    <p class="role">Director de arte · Diseñador gráfico e ilustrador</p>
+    <h1>Lester Espinosa García <span class="leg">(Leg)</span></h1>
+  </div>
+  <div class="rule-double" aria-hidden="true"></div>
+</header>
+
+<nav class="navbar" aria-label="Secciones del portafolio">
+  <div class="wrap">
+    <a href="#trabajos">Trabajos</a><a class="sep" aria-hidden="true">·</a>
+    <a href="#casos">Casos</a><a class="sep" aria-hidden="true">·</a>
+    <a href="#trayectoria">Trayectoria</a><a class="sep" aria-hidden="true">·</a>
+    <a href="#servicios">Servicios</a><a class="sep" aria-hidden="true">·</a>
+    <a href="#aptitudes">Aptitudes</a><a class="sep" aria-hidden="true">·</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
 <main class="wrap">
-<div class="bento">
 
-  <section class="card hero">
-    <p class="kicker">¡Hola! Soy Lester — @lestereg</p>
-    <h1>Lester Espinosa
-      <span class="thin">Director de arte · Diseñador gráfico e ilustrador</span>
-    </h1>
-    <p>Veinte años de trayectoria entre <strong>La Habana y Barcelona</strong> creando marcas, ilustraciones, publicaciones y campañas de comunicación social y cultural. Diseño con color, con oficio y con algo que decir: identidad, género, medio ambiente y comunidad son temas que vuelven una y otra vez en mi trabajo.</p>
-    <div class="chips">
-      <span class="chip fill">Branding</span>
-      <span class="chip terra">Ilustración</span>
-      <span class="chip ocre">Diseño editorial</span>
-      <span class="chip petro">Campañas sociales</span>
-      <span class="chip">Lettering a mano</span>
-      <span class="chip">Producción gráfica</span>
-    </div>
-    <p class="avail"><span class="dot" aria-hidden="true"></span> Disponible para proyectos freelance y contrato en Barcelona · Trabajo en castellano e inglés</p>
-  </section>
+  <!-- Historia principal -->
+  <article class="lead">
+    <p class="rubric">El perfil</p>
+    <h2>Veinte años creando~ando<br>entre La Habana<br>y Barcelona</h2>
+    <p class="dek">Formado en el Instituto Superior de Diseño de La Habana, Lester Espinosa García ha construido identidades, carteles, publicaciones y campañas para organizaciones sociales, instituciones culturales y empresas de salud y tecnología. Hoy, desde Barcelona, suma a ese oficio la comunicación y las operaciones bilingües.</p>
+    <div class="lead-grid">
+      <figure class="art lead-photo">
+        <img src="assets/foto-linkedin.jpg" width="400" height="400" alt="Lester Espinosa García en primer plano: gafas negras, barba canosa, camisa de cuadros verdes sobre camiseta oscura y fondo turquesa">
+        <figcaption>Lester Espinosa García, director de arte, diseñador gráfico e ilustrador, en su foto de perfil de LinkedIn.
+          <span class="credit">Fotografía de perfil · LinkedIn</span>
+        </figcaption>
+      </figure>
 
-  <figure class="card portrait">
-    <img src="assets/retrato.jpg" alt="Autorretrato de Lester Espinosa en recorte de papel en capas sobre fondo magenta burdeos: gafas cuadradas, barba canosa y camisa de cuadros verdes">
-    <figcaption>recorte de papel, mi estilo nº 1</figcaption>
-  </figure>
-
-  <nav class="card dark links" aria-label="Perfiles de Lester Espinosa">
-    <h2>Mis perfiles</h2>
-    <div class="linklist">
-      <a href="https://www.behance.net/lestereg" target="_blank" rel="noopener"><span>Behance<small>Portafolio y casos</small></span><span class="arrow">↗</span></a>
-      <a href="https://www.linkedin.com/in/lestereg/" target="_blank" rel="noopener"><span>LinkedIn<small>Trayectoria profesional</small></span><span class="arrow">↗</span></a>
-      <a href="https://www.instagram.com/lestereg/" target="_blank" rel="noopener"><span>Instagram<small>@lestereg</small></span><span class="arrow">↗</span></a>
-      <a href="https://www.domestika.org/es/lestereg" target="_blank" rel="noopener"><span>Domestika<small>Perfil creativo</small></span><span class="arrow">↗</span></a>
-      <a class="wide" href="https://drive.google.com/drive/folders/13XqTVkjOSi_6Fo8tdYgz3mZCOuVQB19L" target="_blank" rel="noopener"><span>Carpeta de trabajos en Drive<small>Rescatada de mi antiguo Bento</small></span><span class="arrow">↗</span></a>
-    </div>
-  </nav>
-
-  <section class="card terra stats" aria-label="Datos clave">
-    <div class="stat"><b>20 años</b><span>de oficio en diseño e ilustración</span></div>
-    <div class="stat"><b>2 ciudades</b><span>La Habana → Barcelona, una misma mirada</span></div>
-    <div class="stat"><b>ISDi</b><span>Instituto Superior de Diseño, La Habana · 2000–2005</span></div>
-    <div class="stat"><b>ES · EN</b><span>Comunicación en castellano e inglés</span></div>
-  </section>
-
-  <section class="card path">
-    <h2>Trayectoria</h2>
-    <p class="sub">de La Habana a Barcelona, sin soltar el lápiz</p>
-    <div class="timeline">
-      <article class="tl">
-        <p class="when">2022 — hoy</p>
-        <h3>ONG Centro Félix Varela</h3>
-        <p>Dirección de arte, diseño gráfico e ilustración para campañas como <strong>Masculinidades Liberadoras</strong>, <strong>Mujeres de Guano</strong> y el <strong>30 aniversario</strong> del centro: carteles, piezas para redes y materiales de sensibilización.</p>
-      </article>
-      <article class="tl">
-        <p class="when">2020 — 2022</p>
-        <h3>Redes Irma · Oxfam en Cuba</h3>
-        <p>Diseño e ilustración para un proyecto de resiliencia y medio ambiente con <strong>Oxfam</strong>, la <strong>Unión Europea</strong> y la <strong>Agencia Francesa de Desarrollo</strong>: identidad, editorial y comunicación para comunidades.</p>
-      </article>
-      <article class="tl">
-        <p class="when">2000 — 2005</p>
-        <h3>ISDi · La Habana</h3>
-        <p>Formación en el <strong>Instituto Superior de Diseño</strong>. Desde entonces, branding, diseño editorial, ilustración y producción gráfica para cultura, instituciones y organizaciones sociales.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="services">
-    <h2>Qué hago</h2>
-    <p class="sub">las cinco secciones de mi antiguo Bento, vivas otra vez</p>
-    <div class="svc-grid">
-      <article class="svc"><span class="num">uno</span><h3>Branding &amp; logotipos</h3><p>Identidades con carácter: marcas que se recuerdan y sistemas que aguantan el uso diario.</p></article>
-      <article class="svc"><span class="num">dos</span><h3>Posters y carteles</h3><p>Cartelismo de calle y de campaña: una idea clara, un golpe de color, cero relleno.</p></article>
-      <article class="svc"><span class="num">tres</span><h3>Social media</h3><p>Series gráficas para redes con plantilla propia: testimonio, cita y símbolo que se reconoce al instante.</p></article>
-      <article class="svc"><span class="num">cuatro</span><h3>Editorial</h3><p>Portadas, cuadernos formativos, trípticos e infografías que se leen de un vistazo.</p></article>
-      <article class="svc"><span class="num">cinco</span><h3>Web y producción</h3><p>Diseño web y producción de soportes de comunicación, del archivo a la imprenta.</p></article>
-    </div>
-  </section>
-
-  <section class="gallery">
-    <div class="gallery-head">
       <div>
-        <h2>Trabajos</h2>
-        <p class="sub">cada gráfica completa, tal como salió de mi mano — toca para ampliar</p>
-      </div>
-      <div class="filters" role="group" aria-label="Filtrar trabajos">
-        <button type="button" data-filter="all" aria-pressed="true">Todo</button>
-        <button type="button" data-filter="ilustracion" aria-pressed="false">Ilustración</button>
-        <button type="button" data-filter="campana" aria-pressed="false">Campañas</button>
+        <div class="body-cols">
+          <p>Director de arte, diseñador gráfico e ilustrador con veinte años de trayectoria entre La Habana y Barcelona. Su trabajo abarca el branding, la ilustración, el diseño editorial y las campañas de comunicación social y cultural: identidad, género, medio ambiente y comunidad son temas que vuelven una y otra vez en sus piezas, del cartel de calle a la serie para redes sociales.</p>
+          <p>En Cuba dirigió la gráfica de proyectos con la ONG Centro Félix Varela —Masculinidades Liberadoras, Mujeres de Guano, el 30 aniversario del centro—, de Redes Irma con Oxfam, la Unión Europea y la Agencia Francesa de Desarrollo, y de campañas para UNICEF y el Movimiento por la Paz. También firmó la identidad del Festival Eyeife, la gráfica editorial de la revista cultural La Jiribilla y sistemas visuales para la salud y la tecnología en SoftelCuba y la Universidad de las Ciencias Informáticas.</p>
+          <div class="pull">Del cartel de calle a la serie para redes sociales</div>
+          <p>En Barcelona ha sido director creativo de Patakí, con su Manual de Identidad Visual, y hoy atiende al público en castellano, inglés y catalán en SEIDOR e ILUNION: recepción y soporte operativo, gestión de envíos nacionales e internacionales, resolución de incidencias y coordinación de equipos. Esa segunda cara —comunicación, operaciones y trato directo con las personas— no sustituye al diseño: lo completa.</p>
+          <p>Está disponible para proyectos freelance y contrato en Barcelona, y en búsqueda de empleo presencial, híbrido o remoto. Trabaja en castellano e inglés.</p>
+        </div>
+
+        <div class="facts">
+          <h3>Datos esenciales</h3>
+          <dl>
+            <dt>Oficio</dt><dd>Dirección de arte, diseño gráfico e ilustración</dd>
+            <dt>También</dt><dd>Comunicación, traducción y operaciones bilingües</dd>
+            <dt>Formación</dt><dd>ISDi, La Habana · Diseño gráfico e ilustración, 2000–2005</dd>
+            <dt>Base</dt><dd>Barcelona · disponible freelance y contrato</dd>
+            <dt>Idiomas</dt><dd>Castellano nativo · Inglés profesional · Catalán en atención al público</dd>
+          </dl>
+        </div>
       </div>
     </div>
+  </article>
+
+  <!-- Trabajos -->
+  <section class="dept" id="trabajos">
+    <div class="dept-head">
+      <p class="rubric">Departamento de ilustración y campañas</p>
+      <h2>Trabajos</h2>
+      <p class="dek">Cada gráfica se muestra completa, sin recortar ni girar, con su pie de ilustración. Toca cualquier pieza para verla a página entera.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filtrar trabajos">
+      <button type="button" data-filter="all" aria-pressed="true">Todo</button>
+      <button type="button" data-filter="ilustracion" aria-pressed="false">Ilustración</button>
+      <button type="button" data-filter="campana" aria-pressed="false">Campañas</button>
+    </div>
+
     <div class="works" id="works"></div>
+
+    <div class="behance-note">
+      <p class="rubric">El archivo completo</p>
+      <p class="big">82 proyectos en Behance</p>
+      <p>Logotipos, carteles, trípticos, invitaciones, editorial, social media, camisetas, flyers, photocalls, revistas, publicidad, ballet, el Festival Eyeife y la campaña contra la violencia de género. Aquí, una selección; allí, la obra entera.</p>
+      <a class="btn" href="https://www.behance.net/lestereg" target="_blank" rel="noopener">Ver el Behance completo ↗</a>
+    </div>
   </section>
 
-  <section class="card petro bio-en">
-    <h2>About me · from my old Bento</h2>
-    <p>“More than 18 years of experience as a graphic designer, with a wide career in the fields of branding, editorial design and illustration. Also have worked in web design and production of communication supports, arts, equality and gender violence; environment and resilience.”</p>
-    <span class="hand">— así me presentaba en Bento, y sigue siendo verdad (ya van 20)</span>
+  <p class="ornament" aria-hidden="true">✦ ✦ ✦</p>
+
+  <!-- Casos -->
+  <section class="dept" id="casos">
+    <div class="dept-head">
+      <p class="rubric">Casos y proyectos</p>
+      <h2>Encargos que dejaron huella</h2>
+      <p class="dek">Identidades, campañas y publicaciones para organizaciones sociales, cultura, salud y tecnología, a ambos lados del Atlántico.</p>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <p class="no">Nº 1</p>
+        <h3>Centro Félix Varela</h3>
+        <p class="meta">ONG · La Habana · desde enero de 2022</p>
+        <p>Dirección de arte, diseño e ilustración: identidad de <em>Masculinidades Liberadoras</em> y de <em>Mujeres de Guano</em>, campaña del 30 aniversario del centro, postales ilustradas para redes sociales, convocatoria de concurso infantil y materiales promocionales. También, la propuesta metodológica para la formación de masculinidades liberadoras.</p>
+      </article>
+      <article class="case">
+        <p class="no">Nº 2</p>
+        <h3>Redes Irma, con Oxfam</h3>
+        <p class="meta">Oxfam en Cuba · Unión Europea y Agencia Francesa de Desarrollo · 2020–2022</p>
+        <p><em>Redes Irma: fortaleciendo capacidades para la resiliencia.</em> Identidad y productos de comunicación del proyecto: postales ilustradas, folletos y agenda en diseño editorial, y campaña educativa con su identidad y soportes promocionales para comunidades.</p>
+      </article>
+      <article class="case">
+        <p class="no">Nº 3</p>
+        <h3>UNICEF</h3>
+        <p class="meta">Diseño gráfico e ilustración · remoto · 2021</p>
+        <p>Postales e infografías educativas dirigidas a niños, niñas y adolescentes sobre comunicación y cambio climático: piezas claras, cercanas y pensadas para leerse de un vistazo.</p>
+      </article>
+      <article class="case">
+        <p class="no">Nº 4</p>
+        <h3>ReglarizArte, con el MPDL</h3>
+        <p class="meta">Movimiento por la Paz · Regla · Unión Europea y AFD · 2021</p>
+        <p>Dirección de arte de la campaña <em>ReglarizArte</em>: carteles ilustrados, folletos y agenda, y la identidad completa de una iniciativa de arte y comunidad.</p>
+      </article>
+      <article class="case">
+        <p class="no">Nº 5</p>
+        <h3>Festival Eyeife</h3>
+        <p class="meta">PM Records · La Habana · 2018–2019</p>
+        <p>Identidad y branding del festival de música electrónica: gráfica para redes sociales, carteles y catálogos. Un sistema con ritmo propio, del escenario a la pantalla.</p>
+      </article>
+      <article class="case">
+        <p class="no">Nº 6</p>
+        <h3>Revista cultural La Jiribilla</h3>
+        <p class="meta">Diseño gráfico e ilustración · La Habana · 2016–2023</p>
+        <p>Siete años de gráfica editorial: diseño de la revista, ilustraciones, carteles, web y campañas culturales. El oficio editorial en su forma más diaria y exigente.</p>
+      </article>
+      <article class="case">
+        <p class="no">Nº 7</p>
+        <h3>Patakí</h3>
+        <p class="meta">Dirección creativa · Barcelona, híbrido · 2024</p>
+        <p>Dirección creativa y Manual de Identidad Visual: las normas, los usos y el carácter de una marca, escritos para que cualquiera pueda aplicarla bien.</p>
+      </article>
+      <article class="case">
+        <p class="no">Nº 8</p>
+        <h3>SoftelCuba y Galen Clínicas</h3>
+        <p class="meta">Diseño gráfico e ilustración · 2009–2014</p>
+        <p>Identidad y branding, diseño web y multimedia para Galen Clínicas, el sistema de salud cubano, y aplicaciones móviles. Diseño al servicio de sistemas complejos y de uso diario.</p>
+      </article>
+      <article class="case">
+        <p class="no">Nº 9</p>
+        <h3>Universidad de las Ciencias Informáticas</h3>
+        <p class="meta">Dirección de arte y gestión de equipos · 2005–2009</p>
+        <p>Coordinación de equipos de estudiantes, identidad, diseño web, ilustraciones y campañas. Allí, recién salido del ISDi, empezó todo: dirigir, enseñar y diseñar a la vez.</p>
+      </article>
+      <article class="case">
+        <p class="no">Nº 10</p>
+        <h3>Y en Behance, el resto</h3>
+        <p class="meta">82 proyectos · miembro desde 2021</p>
+        <p>Logotipos, posters, trípticos, invitaciones, editorial, social media, camisetas, flyers, photocalls, revistas, soportes, publicidad, ballet y un homenaje a Quino. El archivo completo vive en Behance y en su carpeta de Drive.</p>
+      </article>
+    </div>
   </section>
 
-  <section class="card host">
-    <h2>Esta página es un archivo tuyo</h2>
-    <p>Cuando Bento cerró, el perfil se perdió. Esta página no depende de ningún servicio de perfiles: es un archivo propio que puedes alojar gratis a largo plazo y mover cuando quieras.</p>
-    <ol>
-      <li>Sube esta carpeta a un repositorio de <strong>GitHub</strong> y activa <strong>GitHub Pages</strong>, o arrástrala a <strong>Cloudflare Pages</strong>: ambos son gratuitos y de empresas grandes.</li>
-      <li>Si un día quieres dirección propia, registra un dominio tipo <code>lestereg.com</code> y apúntalo ahí: la dirección será tuya, pase lo que pase con el alojamiento.</li>
-      <li>Guarda una copia de la carpeta en tu Drive, junto a tus trabajos.</li>
+  <p class="ornament" aria-hidden="true">✦ ✦ ✦</p>
+
+  <!-- Trayectoria -->
+  <section class="dept" id="trayectoria">
+    <div class="dept-head">
+      <p class="rubric">La trayectoria completa</p>
+      <h2>De La Habana a Barcelona</h2>
+      <p class="dek">Once etapas, dos ciudades y un mismo hilo: comunicar con claridad, ya sea con un cartel, una identidad o atendiendo a una persona en tres idiomas.</p>
+    </div>
+    <div class="timeline">
+      <article class="job">
+        <p class="when">Dic. 2024 — hoy<span>Barcelona · presencial</span></p>
+        <div>
+          <h3>Atención al público y soporte operativo · <span class="org">SEIDOR</span></h3>
+          <p>Recepción y atención en castellano, inglés y catalán; gestión de paquetería nacional e internacional y de incidencias; aplicaciones corporativas y coordinación de equipos. Orientado a Servicios Generales y Workplace, Operations Support, gestión de activos y comunicación interna.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Ene. 2022 — hoy<span>La Habana · híbrido y freelance</span></p>
+        <div>
+          <h3>Director de arte, diseñador gráfico e ilustrador · <span class="org">ONG Centro Félix Varela</span></h3>
+          <p>Estrategia de marketing creativo freelance y dirección de arte: postales para redes, concurso infantil, identidad de Masculinidades Liberadoras y Mujeres de Guano, 30 aniversario, promocionales y postales ilustradas.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Dic. 2024 — Mar. 2026<span>Barcelona</span></p>
+        <div>
+          <h3>Atención al público · <span class="org">ILUNION</span></h3>
+          <p>Atención al público en castellano, inglés y catalán, gestión de envíos e incidencias y servicio de atención al cliente, en el mismo entorno operativo de SEIDOR.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Ene. — Oct. 2024<span>Barcelona · híbrido</span></p>
+        <div>
+          <h3>Director creativo · <span class="org">Patakí</span></h3>
+          <p>Dirección creativa y elaboración del Manual de Identidad Visual de la marca.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Ene. 2016 — Abr. 2023<span>La Habana</span></p>
+        <div>
+          <h3>Diseñador gráfico e ilustrador · <span class="org">Revista cultural La Jiribilla</span></h3>
+          <p>Diseño editorial, ilustraciones, carteles, web y campañas para una de las revistas culturales de referencia en Cuba.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Sept. 2020 — Dic. 2022<span>La Habana · híbrido</span></p>
+        <div>
+          <h3>Director de arte, diseñador e ilustrador editorial · <span class="org">Oxfam en Cuba</span></h3>
+          <p>Proyecto Redes Irma, financiado por la Unión Europea y la Agencia Francesa de Desarrollo: postales ilustradas, folletos y agenda, campaña educativa e identidad.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Abr. — Dic. 2021<span>Remoto</span></p>
+        <div>
+          <h3>Diseñador gráfico e ilustrador · <span class="org">UNICEF</span></h3>
+          <p>Postales e infografías educativas para niños, niñas y adolescentes sobre comunicación y cambio climático.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Ene. — Abr. 2021<span>Remoto</span></p>
+        <div>
+          <h3>Director de arte · <span class="org">Movimiento por la Paz (MPDL)</span></h3>
+          <p>Campaña ReglarizArte en Regla, con la Unión Europea y la AFD: carteles ilustrados, folletos, agenda e identidad.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Ago. 2018 — Sept. 2019<span>La Habana</span></p>
+        <div>
+          <h3>Director de arte · <span class="org">PM Records</span></h3>
+          <p>Festival Eyeife: identidad, branding, redes sociales, carteles y catálogos.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Mar. 2009 — Oct. 2014<span>La Habana</span></p>
+        <div>
+          <h3>Diseñador gráfico e ilustrador · <span class="org">SoftelCuba</span></h3>
+          <p>Identidad y branding, diseño web y multimedia para Galen Clínicas —el sistema de salud de Cuba— y aplicaciones móviles.</p>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Ago. 2005 — Ene. 2009<span>La Habana</span></p>
+        <div>
+          <h3>Director de arte y gestor de equipos · <span class="org">Universidad de las Ciencias Informáticas</span></h3>
+          <p>Coordinación de equipos de estudiantes, identidad, diseño web, ilustraciones y campañas.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="dept" id="servicios">
+    <div class="dept-head">
+      <p class="rubric">Servicios</p>
+      <h2>Lo que puede encargarle</h2>
+      <p class="dek">Los diez servicios que ofrece en LinkedIn, del logotipo a la traducción.</p>
+    </div>
+    <ol class="services">
+      <li><span class="t">Diseño de logotipos</span><span class="d">Marcas que se recuerdan</span></li>
+      <li><span class="t">Diseño gráfico</span><span class="d">Del cartel al sistema completo</span></li>
+      <li><span class="t">Ilustración</span><span class="d">Editorial, social y de campaña</span></li>
+      <li><span class="t">Publicidad</span><span class="d">Campañas con una idea clara</span></li>
+      <li><span class="t">Diversidad e inclusión</span><span class="d">Comunicación social y de género</span></li>
+      <li><span class="t">Traducción</span><span class="d">Castellano e inglés</span></li>
+      <li><span class="t">Edición de vídeo</span><span class="d">Piezas para redes y campañas</span></li>
+      <li><span class="t">Orientación educativa</span><span class="d">Formación y materiales didácticos</span></li>
+      <li><span class="t">Desarrollo de liderazgo</span><span class="d">Equipos creativos y de trabajo</span></li>
+      <li><span class="t">Asistencia de administración</span><span class="d">Operaciones y soporte bilingüe</span></li>
     </ol>
   </section>
 
-  <footer>
-    <span class="hand">caminando fui lo que fui</span>
-    <p>Lester Espinosa García · @lestereg · Barcelona<br>
-    <a href="https://www.behance.net/lestereg" target="_blank" rel="noopener">Behance</a> ·
-    <a href="https://www.linkedin.com/in/lestereg/" target="_blank" rel="noopener">LinkedIn</a> ·
-    <a href="https://www.instagram.com/lestereg/" target="_blank" rel="noopener">Instagram</a> ·
-    <a href="https://www.domestika.org/es/lestereg" target="_blank" rel="noopener">Domestika</a></p>
-  </footer>
+  <!-- Aptitudes -->
+  <section class="dept" id="aptitudes">
+    <div class="dept-head">
+      <p class="rubric">Aptitudes</p>
+      <h2>El oficio, por departamentos</h2>
+      <p class="dek">Veinte años de herramientas y criterio, ordenados como se ordena una redacción.</p>
+    </div>
+    <div class="skills">
+      <div class="skill-col">
+        <h3>Dirección y marca</h3>
+        <ul>
+          <li>Dirección creativa y artística</li>
+          <li>Branding e identidad visual</li>
+          <li>Estrategia de marca y contenidos</li>
+          <li>Manual de identidad</li>
+          <li>Logotipos y tipografía</li>
+          <li>Señalética</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3>Editorial e ilustración</h3>
+        <ul>
+          <li>Diseño editorial</li>
+          <li>Ilustración digital</li>
+          <li>Diseño de carteles</li>
+          <li>Infografías</li>
+          <li>Campañas creativas</li>
+          <li>Redes sociales</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3>Digital y producción</h3>
+        <ul>
+          <li>Diseño web e interfaces</li>
+          <li>HTML y CSS</li>
+          <li>Photoshop · Illustrator · InDesign</li>
+          <li>Adobe Creative Suite</li>
+          <li>DaVinci Resolve y edición de vídeo</li>
+          <li>Fotografía</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3>Comunicación y gestión</h3>
+        <ul>
+          <li>Comunicación visual e interna</li>
+          <li>Gestión de proyectos y equipos</li>
+          <li>Trabajo en equipo</li>
+          <li>Traducción</li>
+          <li>Atención bilingüe al público</li>
+          <li>Resolución de incidencias</li>
+        </ul>
+      </div>
+    </div>
 
-</div>
+    <div class="trio" style="margin-top:44px">
+      <div>
+        <h3>Estudios</h3>
+        <p class="big">ISDi · La Habana</p>
+        <p>Instituto Superior de Diseño. Diseño gráfico e ilustración, de septiembre de 2000 a julio de 2005.</p>
+      </div>
+      <div>
+        <h3>Idiomas</h3>
+        <p class="big">ES · EN · CA</p>
+        <p>Castellano nativo o bilingüe. Inglés con competencia profesional completa. En SEIDOR atiende también en catalán.</p>
+      </div>
+      <div>
+        <h3>Disponibilidad</h3>
+        <p class="big">Barcelona, y más allá</p>
+        <p>Disponible como freelance y a tiempo completo. En búsqueda de empleo presencial, híbrido o remoto desde Barcelona.</p>
+      </div>
+    </div>
+  </section>
+
 </main>
+
+<!-- Contacto -->
+<footer id="contacto">
+  <div class="wrap">
+    <p class="rubric">Correspondencia</p>
+    <h2>Escribir a Lester</h2>
+    <p class="dek">Un proyecto, una campaña, una vacante o una conversación sobre carteles: sus perfiles están abiertos. El portafolio completo, en Behance; la trayectoria, en LinkedIn.</p>
+    <nav class="profiles" aria-label="Perfiles de Lester Espinosa">
+      <a href="https://www.behance.net/lestereg" target="_blank" rel="noopener"><span class="n">Behance ↗</span><span class="d">82 proyectos y casos</span></a>
+      <a href="https://www.linkedin.com/in/lestereg/" target="_blank" rel="noopener"><span class="n">LinkedIn ↗</span><span class="d">Trayectoria y servicios</span></a>
+      <a href="https://www.instagram.com/lestereg/" target="_blank" rel="noopener"><span class="n">Instagram ↗</span><span class="d">@lestereg</span></a>
+      <a href="https://www.domestika.org/es/lestereg" target="_blank" rel="noopener"><span class="n">Domestika ↗</span><span class="d">Perfil creativo</span></a>
+      <a href="https://drive.google.com/drive/folders/13XqTVkjOSi_6Fo8tdYgz3mZCOuVQB19L" target="_blank" rel="noopener"><span class="n">Drive ↗</span><span class="d">Carpeta de trabajos</span></a>
+    </nav>
+    <div class="sign" aria-hidden="true"></div>
+    <p class="colophon">Lester Espinosa García · @lestereg · Barcelona — La Habana<br>
+    Compuesto en Marcellus y Libre Caslon Text · Todas las gráficas, completas y del autor</p>
+  </div>
+</footer>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Trabajo ampliado">
   <button type="button" id="lbClose" aria-label="Cerrar">✕</button>
   <button type="button" class="nav prev" id="lbPrev" aria-label="Anterior">‹</button>
   <button type="button" class="nav next" id="lbNext" aria-label="Siguiente">›</button>
   <img id="lbImg" alt="">
-  <p class="cap"><span id="lbTitle"></span><small id="lbCat"></small></p>
+  <p class="cap"><b id="lbTitle"></b><span id="lbCat"></span></p>
 </div>
 
 <script>
 var WORKS = [
-  {src:"assets/azucar.jpg",    t:"«Traigo azúcar sin procesar pa’ resolver»", c:"Ilustración y lettering a mano", cat:"ilustracion", alt:"Ilustración de una mujer con caña de azúcar y lettering manuscrito que dice: traigo azúcar sin procesar pa’ resolver"},
-  {src:"assets/aprende.jpg",   t:"«Yo soy un hombre que aprende»", c:"Campaña · Masculinidades Liberadoras", cat:"campana", alt:"Pieza de campaña azul y naranja con una gota que salpica y el texto: Yo soy un hombre que aprende"},
-  {src:"assets/mambo.jpg",     t:"Arriba del mambo", c:"Ilustración", cat:"ilustracion", alt:"Ilustración Arriba del mambo, de Lester Espinosa"},
-  {src:"assets/equidad.jpg",   t:"Equidad", c:"Campaña social · cartel", cat:"campana", alt:"Cartel de campaña sobre equidad, de Lester Espinosa"},
-  {src:"assets/tizne.jpg",     t:"Tizne", c:"Ilustración", cat:"ilustracion", alt:"Ilustración Tizne, de Lester Espinosa"},
-  {src:"assets/alas.jpg",      t:"«No tiene culpa, tiene alas»", c:"Campaña social · cartel", cat:"campana", alt:"Cartel de campaña: no tiene culpa, tiene alas"},
-  {src:"assets/gao.jpg",       t:"Gao", c:"Ilustración", cat:"ilustracion", alt:"Ilustración Gao, de Lester Espinosa"},
-  {src:"assets/liderazgo.jpg", t:"Liderazgo", c:"Campaña social · cartel", cat:"campana", alt:"Cartel de campaña sobre liderazgo, de Lester Espinosa"},
-  {src:"assets/piloto.jpg",    t:"Piloto", c:"Ilustración", cat:"ilustracion", alt:"Ilustración Piloto, de Lester Espinosa"},
-  {src:"assets/unete.jpg",     t:"Únete", c:"Campaña social · cartel", cat:"campana", alt:"Cartel de campaña Únete, de Lester Espinosa"},
-  {src:"assets/elpidio.jpg",   t:"Elpidio", c:"Ilustración", cat:"ilustracion", alt:"Ilustración Elpidio, de Lester Espinosa"},
-  {src:"assets/acompanala.jpg",t:"Acompáñala", c:"Campaña social · cartel", cat:"campana", alt:"Cartel de campaña Acompáñala, de Lester Espinosa"}
+  {src:"assets/azucar.jpg",    t:"«Traigo azúcar sin procesar pa’ resolver»", r:"Ilustración y lettering", c:"Ilustración con lettering a mano: una mujer, la caña de azúcar y la frase escrita como se dice.", cat:"ilustracion", alt:"Ilustración de una mujer con caña de azúcar y lettering manuscrito que dice: traigo azúcar sin procesar pa’ resolver"},
+  {src:"assets/aprende.jpg",   t:"«Yo soy un hombre que aprende»", r:"Campaña social", c:"Pieza de Masculinidades Liberadoras, la campaña del Centro Félix Varela sobre nuevas masculinidades.", cat:"campana", alt:"Pieza de campaña azul y naranja con una gota que salpica y el texto: Yo soy un hombre que aprende"},
+  {src:"assets/mambo.jpg",     t:"Arriba del mambo", r:"Ilustración", c:"Ilustración de Lester Espinosa, completa y sin recorte.", cat:"ilustracion", alt:"Ilustración Arriba del mambo, de Lester Espinosa"},
+  {src:"assets/equidad.jpg",   t:"Equidad", r:"Campaña social", c:"Cartel de campaña sobre equidad, de Lester Espinosa.", cat:"campana", alt:"Cartel de campaña sobre equidad, de Lester Espinosa"},
+  {src:"assets/tizne.jpg",     t:"Tizne", r:"Ilustración", c:"Ilustración de Lester Espinosa, completa y sin recorte.", cat:"ilustracion", alt:"Ilustración Tizne, de Lester Espinosa"},
+  {src:"assets/alas.jpg",      t:"«No tiene culpa, tiene alas»", r:"Campaña social", c:"Cartel de campaña contra la violencia de género: no tiene culpa, tiene alas.", cat:"campana", alt:"Cartel de campaña: no tiene culpa, tiene alas"},
+  {src:"assets/gao.jpg",       t:"Gao", r:"Ilustración", c:"Ilustración de Lester Espinosa, completa y sin recorte.", cat:"ilustracion", alt:"Ilustración Gao, de Lester Espinosa"},
+  {src:"assets/liderazgo.jpg", t:"Liderazgo", r:"Campaña social", c:"Cartel de campaña sobre liderazgo, de Lester Espinosa.", cat:"campana", alt:"Cartel de campaña sobre liderazgo, de Lester Espinosa"},
+  {src:"assets/piloto.jpg",    t:"Piloto", r:"Ilustración", c:"Ilustración de Lester Espinosa, completa y sin recorte.", cat:"ilustracion", alt:"Ilustración Piloto, de Lester Espinosa"},
+  {src:"assets/unete.jpg",     t:"Únete", r:"Campaña social", c:"Cartel de campaña Únete, de Lester Espinosa.", cat:"campana", alt:"Cartel de campaña Únete, de Lester Espinosa"},
+  {src:"assets/elpidio.jpg",   t:"Elpidio", r:"Ilustración", c:"Ilustración de Lester Espinosa, completa y sin recorte.", cat:"ilustracion", alt:"Ilustración Elpidio, de Lester Espinosa"},
+  {src:"assets/acompanala.jpg",t:"Acompáñala", r:"Campaña social", c:"Cartel de campaña Acompáñala, de Lester Espinosa.", cat:"campana", alt:"Cartel de campaña Acompáñala, de Lester Espinosa"}
 ];
 
 var worksEl = document.getElementById("works");
 var visible = WORKS.slice();
 var current = 0;
+var lastFocus = null;
 
 WORKS.forEach(function(w, i){
-  var b = document.createElement("button");
-  b.type = "button";
-  b.className = "work";
-  b.dataset.cat = w.cat;
-  b.setAttribute("aria-label", "Ampliar: " + w.t);
-  var fig = document.createElement("figure");
+  var art = document.createElement("article");
+  art.className = "work";
+  art.dataset.cat = w.cat;
+  var rub = document.createElement("p"); rub.className = "rubric"; rub.textContent = w.r;
+  var h = document.createElement("h3"); h.textContent = w.t;
+  var btn = document.createElement("button");
+  btn.type = "button";
+  btn.setAttribute("aria-label", "Ampliar: " + w.t);
   var img = document.createElement("img");
   img.src = w.src; img.alt = w.alt; img.loading = "lazy";
-  var cap = document.createElement("figcaption");
-  var t = document.createElement("span"); t.className = "t"; t.textContent = w.t;
-  var c = document.createElement("span"); c.className = "c"; c.textContent = w.c;
-  cap.appendChild(t); cap.appendChild(c);
-  fig.appendChild(img); fig.appendChild(cap);
-  b.appendChild(fig);
-  b.addEventListener("click", function(){ openLb(i); });
-  worksEl.appendChild(b);
+  btn.appendChild(img);
+  btn.addEventListener("click", function(){ lastFocus = btn; openLb(i); });
+  var fig = document.createElement("figure");
+  var cap = document.createElement("figcaption"); cap.textContent = w.c;
+  fig.appendChild(btn); fig.appendChild(cap);
+  art.appendChild(rub); art.appendChild(h); art.appendChild(fig);
+  worksEl.appendChild(art);
 });
 
 var filterBtns = document.querySelectorAll(".filters button");
@@ -389,9 +753,15 @@ function openLb(globalIdx){
   current = pos >= 0 ? pos : 0;
   showLb();
   lb.classList.add("open");
+  document.body.style.overflow = "hidden";
   document.getElementById("lbClose").focus();
 }
-function closeLb(){ lb.classList.remove("open"); lbImg.removeAttribute("src"); }
+function closeLb(){
+  lb.classList.remove("open");
+  lbImg.removeAttribute("src");
+  document.body.style.overflow = "";
+  if(lastFocus) lastFocus.focus();
+}
 function step(d){ current = (current + d + visible.length) % visible.length; showLb(); }
 
 document.getElementById("lbClose").addEventListener("click", closeLb);
