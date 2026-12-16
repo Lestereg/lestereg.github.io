@@ -1,0 +1,26 @@
+name: Descomprimir portafolio
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descomprimir y publicar
+        run: |
+          set -e
+          mkdir -p _unzipped
+          unzip -o portafolio-lestereg.zip -d _unzipped
+          SRC=_unzipped
+          if [ -d _unzipped/portafolio-lestereg ]; then SRC=_unzipped/portafolio-lestereg; fi
+          ls -la "$SRC"
+          test -f "$SRC/index.html"
+          rm -rf assets
+          cp -a "$SRC"/. .
+          rm -rf _unzipped portafolio-lestereg.zip .github/workflows/unzip.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Republicar portafolio sin enlace a Drive: index.html y assets"
+          git push
